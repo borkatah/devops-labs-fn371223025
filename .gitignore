@@ -24,3 +24,7 @@ venv/
 
 # MkDocs build output
 site/
+
+# Terraform (the state can contain secrets)
+.terraform/
+*.tfstate*
